@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="PHPTravels Suite" verbose="2" parallel="none">
+
+
+    <test name="TC-01: Demo Form">
+        <classes><class name="tests.DemoFormTest"/></classes>
+    </test>
+
+    <test name="TC-02: Footer">
+        <classes><class name="tests.FooterTest"/></classes>
+    </test>
+
+    <test name="TC-03: Navigation">
+        <classes><class name="tests.NavigationTest"/></classes>
+    </test>
+
+    <test name="TC-09: Blog Page">
+        <classes><class name="tests.BlogPageTest"/></classes>
+    </test>
+
+    <test name="TC-10: Pricing Page">
+        <classes><class name="tests.PricingPageTest"/></classes>
+    </test>
+
+    <test name="TC-11: Contact Page">
+        <classes><class name="tests.ContactPageTest"/></classes>
+    </test>
+
+    <test name="TC-12: Page Titles and SEO">
+        <classes><class name="tests.PageTitleAndSEOTest"/></classes>
+    </test>
+
+    <!-- ── GROUP 2: Frontend App ────────────────────────────── -->
+    <test name="TC-05: Login">
+        <classes><class name="tests.LoginTest"/></classes>
+    </test>
+
+    <test name="TC-04: Hotel Search">
+        <classes><class name="tests.HotelSearchTest"/></classes>
+    </test>
+
+    <test name="TC-06: Flight Search">
+        <classes><class name="tests.FlightSearchTest"/></classes>
+    </test>
+
+    <test name="TC-07: Tours Search">
+        <classes><class name="tests.ToursSearchTest"/></classes>
+    </test>
+
+    <test name="TC-08: Car Rental">
+        <classes><class name="tests.CarRentalTest"/></classes>
+    </test>
+
+</suite>
